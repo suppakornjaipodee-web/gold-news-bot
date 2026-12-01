@@ -1,0 +1,41 @@
+name: Finnhub gold news
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: finnhub-news
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore seen list
+        uses: actions/cache/restore@v4
+        with:
+          path: finnhub_seen.json
+          key: fhseen-${{ github.run_id }}
+          restore-keys: fhseen-
+
+      - name: Check Finnhub news
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+        run: python finnhub_news.py
+
+      - name: Save seen list
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: finnhub_seen.json
+          key: fhseen-${{ github.run_id }}
