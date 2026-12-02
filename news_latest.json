@@ -1,4 +1,23 @@
 {
- "items": [],
- "updated_bkk": "2026-12-02 14:56"
+ "items": [
+  {
+   "time_bkk": "2026-12-02 14:52",
+   "ts": 1796197920,
+   "category": "อิหร่าน/ฮอร์มุซ/สงคราม",
+   "priority": 5,
+   "title": "Cargo ship carrying Russian corn sinks off Iran's Caspian port of Anzali, 15 crew missing - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVHRzb3E2MWFBS1hkck5YeHBrbE5IbFpKRWN6MHBtOUFIaGI0c1pTZlhyTlNfbFItMVVyNXJ2VXJsbTl1Zk5OclA2bG5yd3ZsRl81M0d2d2U2am5xSDhlSjZzWEhoUlVGMUV4LVM5ZGFmUno2cWlCU21XSzU3dWdBSE5tcG93MkhLSm8zUXptV2FmLTJNdFd4U2hwRkVVTUxqSEFFREFjX3hJUUxnR25DSGVBT0p6dDd4Z2FDMXkxRmd4Y195dGFqSHhB?oc=5"
+  },
+  {
+   "time_bkk": "2026-12-02 14:30",
+   "ts": 1796196606,
+   "category": "ตัวเลขเศรษฐกิจสหรัฐ",
+   "priority": 4,
+   "title": "Switzerland November CPI +1.4% vs +1.4% y/y expected",
+   "source": "Forexlive",
+   "url": "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/"
+  }
+ ],
+ "updated_bkk": "2026-12-02 17:29"
 }
