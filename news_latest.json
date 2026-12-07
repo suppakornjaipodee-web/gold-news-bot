@@ -1,14 +1,32 @@
 {
  "items": [
   {
-   "time_bkk": "2026-12-07 07:59",
-   "ts": 1796605190,
-   "category": "อิหร่าน/ฮอร์มุซ/สงคราม",
+   "time_bkk": "2026-12-07 16:54",
+   "ts": 1796637269,
+   "category": "เฟด/ดอกเบี้ย + ดอลลาร์/บอนด์",
    "priority": 5,
-   "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says - Reuters",
+   "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html"
+  },
+  {
+   "time_bkk": "2026-12-07 16:24",
+   "ts": 1796635460,
+   "category": "เฟด/ดอกเบี้ย",
+   "priority": 5,
+   "title": "Stocks ease as caution prevails before Nvidia earnings, Fed meeting - Reuters",
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5"
+  },
+  {
+   "time_bkk": "2026-12-07 16:12",
+   "ts": 1796634737,
+   "category": "อิหร่าน/ฮอร์มุซ/สงคราม + น้ำมัน",
+   "priority": 5,
+   "title": "Oil rises almost 2% on supply concerns, tanker attacks - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5"
   }
  ],
- "updated_bkk": "2026-12-07 09:24"
+ "updated_bkk": "2026-12-07 18:55"
 }
