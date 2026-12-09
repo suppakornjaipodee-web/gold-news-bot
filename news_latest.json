@@ -1,68 +1,32 @@
 {
  "items": [
   {
-   "time_bkk": "2026-12-09 13:17",
-   "ts": 1796797066,
-   "category": "อิหร่าน/ฮอร์มุซ/สงคราม",
-   "priority": 5,
-   "title": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFlMGc3YU9oYmpsYWp4ZHdvYUs0QndqMFhBTGpxM0IxM1ZjYU1lRnF4ZDZUdnA3VWNYRU1BemE0dkx5UDBxMU1WdS1BZFF3SURqeThNVmNHSW03T1JCZmwtMFI1Ul9NYWkxY0NlVEZkQVpjX2J3OWtIbDY0YUpUUlZzVlc1OTlYU21KMXBWN1FZX1dWaUluUWpFdGd1UnlMamJZT1Y5dmJhODFlUzdoZ0xTRmljbFJP?oc=5"
-  },
-  {
-   "time_bkk": "2026-12-09 12:59",
-   "ts": 1796795952,
+   "time_bkk": "2026-12-10 04:42",
+   "ts": 1796852562,
    "category": "เฟด/ดอกเบี้ย",
    "priority": 5,
-   "title": "Rupee drifts higher on flow support heading into Fed outcome - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQng4UHphTzBiWHdxRlpUQ3dWdTZ3V2VHUW9peHJOUWZTUWZaU29JQ0d5NWJEQk5XS0VEY19pd1FjTUxmOURHdVowTmQxVGZXRklIb3RFejJZTVktR3liSVpSWlQ5M3lvWnlPWFdhQkpaSHdVWHVfVlRZUWVjelN5ZmJNWnNYdnJ3RHZiQ0pfTzFFcDJTZjRWOGZjQzJJMHRWUU1OVjNRcnlCUkRydm5Vd0FvQ1NSMGM?oc=5"
+   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
   },
   {
-   "time_bkk": "2026-12-09 11:47",
-   "ts": 1796791668,
-   "category": "อิหร่าน/ฮอร์มุซ/สงคราม",
+   "time_bkk": "2026-12-10 04:38",
+   "ts": 1796852287,
+   "category": "เฟด/ดอกเบี้ย + ดอลลาร์/บอนด์",
    "priority": 5,
-   "title": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSWt3Q01BamhHUXc3Q1d5TFFxRTJxSWljYUtLSDlPSEU0UkhqcVFRczA5cFRjalNPMlNRV3V1RnRhMC1CSFFrVjVKY0hWYmZyalhDY2JzT1JaODdSQlp6TmRNNTJrdURiNHdwcVJSSmotak1jZHRITHJEUVJXaFpRR3FNWTNENGJEQmNNaF9IckRBM2FvMmN5VXI5ako5Ykl1UmtzbmthVUNNM3JQcl91RzYtWUVlZk1lUk1NSVRoR3lwTVQzMlNvZ0ZpWQ?oc=5"
+   "title": "investingLive Americas FX news wrap 9 Dec: Fed hikes, yields fall and stocks recover late",
+   "source": "Forexlive",
+   "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-9-dec-fed-hikes-yields-fall-and-stocks-recover-late/"
   },
   {
-   "time_bkk": "2026-12-09 11:36",
-   "ts": 1796790962,
-   "category": "น้ำมัน",
-   "priority": 4,
-   "title": "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5"
-  },
-  {
-   "time_bkk": "2026-12-09 11:30",
-   "ts": 1796790624,
-   "category": "ตัวเลขเศรษฐกิจสหรัฐ + น้ำมัน",
-   "priority": 4,
-   "title": "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5"
-  },
-  {
-   "time_bkk": "2026-12-09 11:21",
-   "ts": 1796790104,
-   "category": "เฟด/ดอกเบี้ย + ทองคำ",
+   "time_bkk": "2026-12-10 03:11",
+   "ts": 1796847105,
+   "category": "เฟด/ดอกเบี้ย",
    "priority": 5,
-   "title": "Gold ticks up with Fed rate decision on tap - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5"
-  },
-  {
-   "time_bkk": "2026-12-09 11:13",
-   "ts": 1796789634,
-   "category": "น้ำมัน",
-   "priority": 4,
-   "title": "India allows refiners to use Chinese ships for Gulf oil, gas imports - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTE2V2JaNlhZWU5sdXNvaDFYTGF2TERDME1uUkV0ZHAtLTQzaWMwWGlBYWNxRUo0XzhOcnpCdEJQVkZTYUViVVFqOWtOR1Q3ckt6LXFBdGZnMHpWb1pqbFBPVTF1ZXV3c2xlSDktZkNMdnYtU2VRTDJoQnZKeThlUDJ3OHd6OXhxWnd0T0VZQVpZRkVJTG5keFN5a3V1UHZmbUdTUU5raVNXeXBlQkZIRENn?oc=5"
+   "title": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html"
   }
  ],
- "updated_bkk": "2026-12-09 14:59"
+ "updated_bkk": "2026-12-10 06:21"
 }
