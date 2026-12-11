@@ -1,23 +1,32 @@
 {
  "items": [
   {
-   "time_bkk": "2026-12-11 09:19",
-   "ts": 1796955557,
+   "time_bkk": "2026-12-12 02:50",
+   "ts": 1797018659,
+   "category": "อิหร่าน/ฮอร์มุซ/สงคราม",
+   "priority": 5,
+   "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3Y2eDhuNzlja2ItRnFuZ2thS0k4cnJXMmZhX3h6YThjVUdQN1QyN3BTaUR0ZkR4el92MldBeHhYRFRTaGpOMWtiZDZuQlJyWDFfemYyR3c4SnhUd2dwdGt4MDVCMGxtMWVnUUdXTU1MYktKMnYxVnhFYk1Jc21WYWpxdU9yYmc2WG1CLXp0OGlnWGdYN2xjcXVTMTNEVEV0dTktNGljTUkwVWFaaGR6MVZlRnUyd29nYUVhTV9LTXA?oc=5"
+  },
+  {
+   "time_bkk": "2026-12-12 01:52",
+   "ts": 1797015171,
+   "category": "อิหร่าน/ฮอร์มุซ/สงคราม + น้ำมัน",
+   "priority": 5,
+   "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+  },
+  {
+   "time_bkk": "2026-12-12 00:28",
+   "ts": 1797010127,
    "category": "อิหร่าน/ฮอร์มุซ/สงคราม + น้ำมัน",
    "priority": 5,
    "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
-  },
-  {
-   "time_bkk": "2026-12-11 08:47",
-   "ts": 1796953672,
-   "category": "อิหร่าน/ฮอร์มุซ/สงคราม",
-   "priority": 5,
-   "title": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5"
   }
  ],
- "updated_bkk": "2026-12-11 11:37"
+ "updated_bkk": "2026-12-12 04:26"
 }
