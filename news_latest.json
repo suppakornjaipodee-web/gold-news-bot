@@ -1,14 +1,32 @@
 {
  "items": [
   {
-   "time_bkk": "2026-12-17 12:41",
-   "ts": 1797486107,
+   "time_bkk": "2026-12-17 20:31",
+   "ts": 1797514261,
+   "category": "เฟด/ดอกเบี้ย",
+   "priority": 5,
+   "title": "Philadelphia Fed Business Index for December 2.3 vs 12.0 estimate",
+   "source": "Forexlive",
+   "url": "https://investinglive.com/news/philadelphia-fed-business-index-for-december-2-3-vs-12-0-estimate/"
+  },
+  {
+   "time_bkk": "2026-12-17 20:28",
+   "ts": 1797514096,
    "category": "อิหร่าน/ฮอร์มุซ/สงคราม + น้ำมัน",
    "priority": 5,
    "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5"
+  },
+  {
+   "time_bkk": "2026-12-17 19:00",
+   "ts": 1797508801,
+   "category": "เฟด/ดอกเบี้ย",
+   "priority": 5,
+   "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
   }
  ],
- "updated_bkk": "2026-12-17 14:44"
+ "updated_bkk": "2026-12-17 21:39"
 }
