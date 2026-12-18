@@ -1,14 +1,23 @@
 {
  "items": [
   {
-   "time_bkk": "2026-12-18 11:34",
-   "ts": 1797568476,
+   "time_bkk": "2026-12-18 21:32",
+   "ts": 1797604342,
+   "category": "เฟด/ดอกเบี้ย + ตัวเลขเศรษฐกิจสหรัฐ",
+   "priority": 5,
+   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+  },
+  {
+   "time_bkk": "2026-12-18 19:44",
+   "ts": 1797597862,
    "category": "อิหร่าน/ฮอร์มุซ/สงคราม + น้ำมัน",
    "priority": 5,
-   "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium - Reuters",
+   "title": "Oil prices pull back after gains on Middle East tanker attacks - Reuters",
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5"
   }
  ],
- "updated_bkk": "2026-12-18 15:05"
+ "updated_bkk": "2026-12-18 21:58"
 }
