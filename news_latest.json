@@ -1,14 +1,23 @@
 {
  "items": [
   {
-   "time_bkk": "2026-12-18 03:01",
-   "ts": 1797537695,
-   "category": "อิหร่าน/ฮอร์มุซ/สงคราม + น้ำมัน",
+   "time_bkk": "2026-12-18 08:06",
+   "ts": 1797555986,
+   "category": "อิหร่าน/ฮอร์มุซ/สงคราม",
    "priority": 5,
-   "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
+   "title": "Britain's Miliband to visit Berlin for Iran talks - Reuters",
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5"
+  },
+  {
+   "time_bkk": "2026-12-18 06:32",
+   "ts": 1797550355,
+   "category": "ตัวเลขเศรษฐกิจสหรัฐ",
+   "priority": 4,
+   "title": "Japan November core CPI rises 2.6% y/y, as expected, the fastest pace in a year",
+   "source": "Forexlive",
+   "url": "https://investinglive.com/news/japan-november-core-cpi-rises-2-6-y-y-as-expected-the-fastest-pace-in-a-year/"
   }
  ],
- "updated_bkk": "2026-12-18 05:57"
+ "updated_bkk": "2026-12-18 09:03"
 }
